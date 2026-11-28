@@ -19,6 +19,10 @@
     {
       "date": "2026-11-27",
       "titre": "USN Journal (Update Sequence Number Journal)"
+    },
+    {
+      "date": "2026-11-28",
+      "titre": "Amcache (Amcache.hve)"
     }
   ],
   "reflexions": [
@@ -46,6 +50,11 @@
       "date": "2026-11-27",
       "titre": "Le chiffrement inviolable nuit-il au bien commun ?",
       "label": "Chiffrement d'État et compromis de souveraineté"
+    },
+    {
+      "date": "2026-11-28",
+      "titre": "Sécuriser les infrastructures vitales justifie-t-il une surveillance totale des humains qui les opèrent ?",
+      "label": "Surveillance interne et libertés dans les infrastructures vitales"
     }
   ],
   "news": [
@@ -98,6 +107,21 @@
       "date": "2026-11-27",
       "titre": "Faille critique d'élévation de privilèges dans le noyau Linux",
       "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"
+    },
+    {
+      "date": "2026-11-28",
+      "titre": "Faille zero-day critique dans la plateforme de supervision Cacti",
+      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
+    },
+    {
+      "date": "2026-11-28",
+      "titre": "Des infrastructures critiques suisses compromises par des cyberattaques pilotées par IA",
+      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
+    },
+    {
+      "date": "2026-11-28",
+      "titre": "L'éditeur français de logiciels logistiques Infflux visé par un ransomware",
+      "url": "https://www.cyberattaque.org/cyberattaque-infflux-bext-ws-ransomware/"
     }
   ]
 }
