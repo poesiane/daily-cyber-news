@@ -23,6 +23,10 @@
     {
       "date": "2026-11-28",
       "titre": "Amcache (Amcache.hve)"
+    },
+    {
+      "date": "2026-11-29",
+      "titre": "Process Hollowing"
     }
   ],
   "reflexions": [
@@ -55,6 +59,11 @@
       "date": "2026-11-28",
       "titre": "Sécuriser les infrastructures vitales justifie-t-il une surveillance totale des humains qui les opèrent ?",
       "label": "Surveillance interne et libertés dans les infrastructures vitales"
+    },
+    {
+      "date": "2026-11-29",
+      "titre": "L'attribution d'une cyberattaque est-elle un acte technique ou politique ?",
+      "label": "Attribution des cyberattaques entre preuve technique et opportunité politique"
     }
   ],
   "news": [
@@ -122,6 +131,21 @@
       "date": "2026-11-28",
       "titre": "L'éditeur français de logiciels logistiques Infflux visé par un ransomware",
       "url": "https://www.cyberattaque.org/cyberattaque-infflux-bext-ws-ransomware/"
+    },
+    {
+      "date": "2026-11-29",
+      "titre": "Cyberattaque contre le Centre hospitalier de Cadillac",
+      "url": "https://www.cyberattaque.org/centre-hospitalier-de-cadillac-letablissement-psychiatrique-frappe-par-une-cyberattaque/"
+    },
+    {
+      "date": "2026-11-29",
+      "titre": "Compromission des utilitaires Windows Q-Dir et DesktopOK",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+    },
+    {
+      "date": "2026-11-29",
+      "titre": "Vol de données personnelles chez lePERMISLIBRE",
+      "url": "https://www.cyberattaque.org/cyberattaque-chez-lepermislibre-les-dossiers-des-candidats-au-permis-de-conduire-aux-mains-des-pirates/"
     }
   ]
 }
