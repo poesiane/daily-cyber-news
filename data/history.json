@@ -27,6 +27,10 @@
     {
       "date": "2026-11-29",
       "titre": "Process Hollowing"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Device Code Phishing (phishing par code d'appareil)"
     }
   ],
   "reflexions": [
@@ -64,6 +68,11 @@
       "date": "2026-11-29",
       "titre": "L'attribution d'une cyberattaque est-elle un acte technique ou politique ?",
       "label": "Attribution des cyberattaques entre preuve technique et opportunité politique"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Quand les contrôles de sécurité deviennent des indices pour l'attaquant, qui protège qui ?",
+      "label": "Contrôles de sécurité détournés par les agents autonomes"
     }
   ],
   "news": [
@@ -146,6 +155,21 @@
       "date": "2026-11-29",
       "titre": "Vol de données personnelles chez lePERMISLIBRE",
       "url": "https://www.cyberattaque.org/cyberattaque-chez-lepermislibre-les-dossiers-des-candidats-au-permis-de-conduire-aux-mains-des-pirates/"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Cyberattaque au CHU de Bordeaux",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Campagne de phishing MadApe contre Microsoft 365",
+      "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Vulnérabilité critique dans RabbitMQ OAuth2",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
     }
   ]
 }
