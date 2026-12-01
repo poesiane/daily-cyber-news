@@ -31,6 +31,10 @@
     {
       "date": "2026-11-30",
       "titre": "Device Code Phishing (phishing par code d'appareil)"
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Alternate Data Streams (ADS)"
     }
   ],
   "reflexions": [
@@ -73,6 +77,11 @@
       "date": "2026-11-30",
       "titre": "Quand les contrôles de sécurité deviennent des indices pour l'attaquant, qui protège qui ?",
       "label": "Contrôles de sécurité détournés par les agents autonomes"
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Confier sa défense à un tiers met-il en péril la souveraineté ?",
+      "label": "Externalisation de la réponse à incident et souveraineté"
     }
   ],
   "news": [
@@ -170,6 +179,21 @@
       "date": "2026-11-30",
       "titre": "Vulnérabilité critique dans RabbitMQ OAuth2",
       "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Le groupe d'ESN Smile victime d'une cyberattaque",
+      "url": "https://www.cyberattaque.org/le-groupe-informatique-smile-victime-dune-cyberattaque-des-donnees-derobees-chez-plusieurs-de-ses-clients/"
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Faille critique EDK II contournant le Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Vente d'accès à des pare-feux Fortinet d'entreprises françaises",
+      "url": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/"
     }
   ]
 }
