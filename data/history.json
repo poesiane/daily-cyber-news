@@ -35,6 +35,10 @@
     {
       "date": "2026-12-01",
       "titre": "Alternate Data Streams (ADS)"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "System Resource Usage Monitor (SRUM)"
     }
   ],
   "reflexions": [
@@ -82,6 +86,11 @@
       "date": "2026-12-01",
       "titre": "Confier sa défense à un tiers met-il en péril la souveraineté ?",
       "label": "Externalisation de la réponse à incident et souveraineté"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "Le cyberespace peut-il tolérer des sanctuaires inviolables ?",
+      "label": "Sanctuarisation des infrastructures critiques et cyberguerre"
     }
   ],
   "news": [
@@ -194,6 +203,21 @@
       "date": "2026-12-01",
       "titre": "Vente d'accès à des pare-feux Fortinet d'entreprises françaises",
       "url": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "Faille USB2Shell dans le noyau Linux",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "Intrusion et vol de données chez le producteur d'électricité JERA",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "Les serveurs de Shadow paralysés par une cyberattaque",
+      "url": "https://www.cyberattaque.org/shadow-des-hackers-utilisent-lia-pour-sattaquer-a-des-milliers-de-serveurs/"
     }
   ]
 }
