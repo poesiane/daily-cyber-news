@@ -39,6 +39,10 @@
     {
       "date": "2026-12-02",
       "titre": "System Resource Usage Monitor (SRUM)"
+    },
+    {
+      "date": "2026-12-03",
+      "titre": "DLL Side-Loading (chargement latéral de DLL)"
     }
   ],
   "reflexions": [
@@ -91,6 +95,11 @@
       "date": "2026-12-02",
       "titre": "Le cyberespace peut-il tolérer des sanctuaires inviolables ?",
       "label": "Sanctuarisation des infrastructures critiques et cyberguerre"
+    },
+    {
+      "date": "2026-12-03",
+      "titre": "La contre-attaque en cyberdéfense est-elle une légitime défense ?",
+      "label": "Ethique et légitimité de la contre-attaque cyber"
     }
   ],
   "news": [
@@ -218,6 +227,21 @@
       "date": "2026-12-02",
       "titre": "Les serveurs de Shadow paralysés par une cyberattaque",
       "url": "https://www.cyberattaque.org/shadow-des-hackers-utilisent-lia-pour-sattaquer-a-des-milliers-de-serveurs/"
+    },
+    {
+      "date": "2026-12-03",
+      "titre": "Multiples vulnérabilités critiques dans Mitel MiCollab",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/"
+    },
+    {
+      "date": "2026-12-03",
+      "titre": "Deux failles maximales corrigées dans HPE Networking Central On-Premises",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    },
+    {
+      "date": "2026-12-03",
+      "titre": "Cyberattaque contre l'éditeur de logiciels macompta.fr",
+      "url": "https://www.cyberattaque.org/macompta-fr-une-cyberattaque-paralyse-la-comptabilite-et-la-facturation-des-entreprises/"
     }
   ]
 }
