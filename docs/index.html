@@ -55,55 +55,63 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <main>
 <header>
 <h1>Daily Cyber News</h1>
-<p class="date">Jeudi 3 décembre 2026</p>
+<p class="date">Vendredi 4 décembre 2026</p>
 </header>
 <!--BANNER--><!--/BANNER-->
 
 <section>
-<h2>Météo à Rennes</h2>
-<p>Données météo indisponibles ce matin.</p>
+<h2>Météo à Rennes ☁️</h2>
+<div class="weather">
+<div class="wtxt">
+<div class="temps"><div><b>7°</b><span>Matin</span></div><div><b>8°</b><span>Midi</span></div><div><b>8°</b><span>Soir</span></div></div>
+<p class="row"><b>Tenue</b> : jean, gros pull, doudoune, baskets, écharpe</p>
+<p class="row"><b>Voiture</b> : Attention brouillard : conduire prudemment</p>
+</div>
+<svg class="avatar" viewBox="292 6 96 170" role="img" aria-label="Avatar portant la tenue du jour : jean, gros pull, doudoune, baskets, écharpe"><rect x="318" y="118" width="20" height="42" rx="4" fill="#4a6fa5"/><rect x="342" y="118" width="20" height="42" rx="4" fill="#4a6fa5"/><ellipse cx="326" cy="162" rx="14" ry="6" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="0.5"/><ellipse cx="354" cy="162" rx="14" ry="6" fill="#f5f5f5" stroke="#b5b5b5" stroke-width="0.5"/><rect x="312" y="62" width="56" height="62" rx="10" fill="#e8d9bf"/><rect x="327" y="57" width="26" height="10" rx="5" fill="#d0c3ab"/><rect x="309" y="62" width="62" height="60" rx="9" fill="#3f6b4f"/><rect x="334" y="62" width="12" height="52" fill="#e8d9bf"/><line x1="309" y1="77" x2="334" y2="77" stroke="#2c4a37" stroke-width="1"/><line x1="346" y1="77" x2="371" y2="77" stroke="#2c4a37" stroke-width="1"/><line x1="309" y1="92" x2="334" y2="92" stroke="#2c4a37" stroke-width="1"/><line x1="346" y1="92" x2="371" y2="92" stroke="#2c4a37" stroke-width="1"/><line x1="309" y1="107" x2="334" y2="107" stroke="#2c4a37" stroke-width="1"/><line x1="346" y1="107" x2="371" y2="107" stroke="#2c4a37" stroke-width="1"/><rect x="300" y="66" width="14" height="46" rx="7" fill="#3f6b4f"/><rect x="366" y="66" width="14" height="46" rx="7" fill="#3f6b4f"/><circle cx="307" cy="116" r="5" fill="#f1c9a5"/><circle cx="373" cy="116" r="5" fill="#f1c9a5"/><ellipse cx="340" cy="40" rx="20" ry="22" fill="#5a3825"/><rect x="335" y="52" width="10" height="14" fill="#f1c9a5"/><circle cx="340" cy="42" r="15" fill="#f1c9a5"/><path d="M323 40 Q340 16 357 40 Q348 30 340 30 Q332 30 323 40Z" fill="#5a3825"/><rect x="327" y="58" width="26" height="10" rx="5" fill="#c0392b"/><rect x="344" y="64" width="9" height="28" rx="3" fill="#c0392b"/></svg>
+</div>
 </section>
 
 <section>
 <h2>News Cyber 🚀</h2>
 <article>
-<h3>Multiples vulnérabilités critiques dans Mitel MiCollab</h3>
-<dl><dt>Victime</dt><dd>Mitel</dd><dt>Attaque</dt><dd>Téléversement d’arbitraire de fichiers (CVE-2026-133275)</dd><dt>Criticité</dt><dd><span class="crit c-i">importante</span></dd></dl>
-<p>Le CERT-FR alerte sur plusieurs vulnérabilités affectant le composant de conférence de Mitel MiCollab. La faille principale, référencée sous le sigle CVE-2026-133275, permet à un attaquant non authentifié de téléverser des fichiers arbitraires sur le serveur cible. L’application rapide des correctifs fournis par l’éditeur est vivement recommandée pour prévenir tout risque de compromission.</p>
-<p class="src">CERT-FR, 2 déc.</p>
+<h3>Exécution de code sans authentification sur les automates CODESYS</h3>
+<dl><dt>Victime</dt><dd>Automates programmables industriels (PLC) exploitant CODESYS Control</dd><dt>Attaque</dt><dd>RCE non authentifiée (exécution de code à distance)</dd><dt>Criticité</dt><dd><span class="crit c-i">importante</span></dd></dl>
+<p>Une faille critique découverte dans le runtime CODESYS Control permet à un attaquant d’exécuter du code arbitraire sur des automates industriels sans mot de passe ni action d’un opérateur. L’exploitation nécessite uniquement une accessibilité réseau aux services de programmation en ligne du contrôleur. Treize des vingt-six gammes de produits industriels affectées disposent déjà d’un correctif de sécurité.</p>
+<p class="src">The Hacker News, 3 déc.</p>
 </article>
 
 <article>
-<h3>Deux failles maximales corrigées dans HPE Networking Central On-Premises</h3>
-<dl><dt>Victime</dt><dd>Hewlett Packard Enterprise</dd><dt>Attaque</dt><dd>Identifiants codés en dur (CVE-2026-137285) et score CVSS 10.0</dd><dt>Criticité</dt><dd><span class="crit c-i">importante</span></dd></dl>
-<p>Hewlett Packard Enterprise a publié des mises à jour de sécurité pour combler deux vulnérabilités de sévérité maximale touchant sa solution Networking Central On-Premises. La faille principale repose sur des identifiants codés en dur qui permettent à un attaquant de prendre le contrôle total des équipements et d’accéder aux données sensibles. Aucun contournement temporaire n’est proposé, rendant l’installation des correctifs urgente.</p>
-<p class="src">The Hacker News, 2 déc.</p>
+<h3>Contournement des pare-feux Linux via une faille IPv6 vieille de 21 ans</h3>
+<dl><dt>Victime</dt><dd>Noyau Linux (sous-système Netfilter)</dd><dt>Attaque</dt><dd>CVE-2026-139281 (contournement de règles de filtrage avec état)</dd><dt>Criticité</dt><dd><span class="crit c-i">importante</span></dd></dl>
+<p>Une vulnérabilité critique affectant le suivi de connexions de Netfilter permet à un attaquant distant d’outrepasser les règles de pare-feu d’un système Linux via des paquets IPv6 fragmentés. Notée 9.1 sur 10 par Red Hat, la faille ne requiert aucun privilège ni interaction utilisateur pour atteindre des services censés être bloqués. Elle ne s’active que lorsque du trafic IPv6 fragmenté parvient directement à un noyau non corrigé.</p>
+<p class="src">The Hacker News, 3 déc.</p>
 </article>
 
 <article>
-<h3>Cyberattaque contre l’éditeur de logiciels macompta.fr</h3>
-<dl><dt>Victime</dt><dd>macompta.fr</dd><dt>Attaque</dt><dd>Cyberattaque et indisponibilité de service</dd><dt>Criticité</dt><dd><span class="crit c-m">moyenne</span></dd></dl>
-<p>L’éditeur français de logiciels de comptabilité et de facturation macompta.fr a été frappé par une cyberattaque entraînant la paralysie de ses services. De nombreuses entreprises clientes se trouvent actuellement dans l’impossibilité d’accéder à leurs outils de gestion quotidienne. L’origine exacte de l’incident et l’éventualité d’une exfiltration de données restent à confirmer.</p>
-<p class="src">Cyberattaque.org, 2 déc.</p>
+<h3>Cyberattaque et fuite de données confirmée à la BRED</h3>
+<dl><dt>Victime</dt><dd>BRED Banque Populaire</dd><dt>Attaque</dt><dd>Cyberattaque et exfiltration de données</dd><dt>Criticité</dt><dd><span class="crit c-m">moyenne</span></dd></dl>
+<p>La banque française a confirmé avoir subi une fuite de données qui l’a contrainte à suspendre temporairement l’accès à son portail en ligne et à plusieurs opérations courantes. Les investigations initiales menées par l’établissement indiquent qu’aucune transaction frauduleuse n’a été détectée à ce stade. La nature exacte des données dérobées et le vecteur initial de compromission ne sont pas encore rendus publics.</p>
+<p class="src">ZATAZ, 3 déc.</p>
 </article>
 </section>
 
 <section>
-<h2>Today’s word is DLL Side-Loading (chargement latéral de DLL) 🔎</h2>
-<p class="def"><b>Définition</b> : Technique d’évasion consistant à placer une DLL (bibliothèque de liens dynamiques) malveillante dans le même répertoire qu’un exécutable légitime et signé pour forcer ce dernier à la charger automatiquement lors de son lancement.</p>
-<p class="def"><b>Exemple</b> : Un attaquant dépose une DLL malveillante nommée version.dll dans le dossier d’un exécutable légitime comme calc.exe, qui l’exécute alors sans déclencher d’alerte antivirale immédiate.</p>
-<p class="dfir"><b>Côté DFIR</b> : Pour l’analyste, la détection nécessite d’examiner l’ordre de recherche des DLL et de repérer les processus légitimes exécutés depuis des répertoires inhabituels comme C:\Users\Public. L’analyse de la signature numérique des DLL chargées en mémoire et des journaux Sysmon permet de confirmer l’anomalie.</p>
+<h2>Today’s word is Fichiers Prefetch (.pf) 🔎</h2>
+<p class="def"><b>Définition</b> : Artefacts créés automatiquement par Windows pour accélérer le lancement des logiciels en enregistrant les fichiers et métadonnées nécessaires au démarrage de chaque application.</p>
+<p class="def"><b>Exemple</b> : La présence d’un fichier MIMIKATZ.EXE-B2A89F12.pf dans le répertoire C:\Windows\Prefetch attestant de l’exécution de cet outil offensif.</p>
+<p class="dfir"><b>Côté DFIR</b> : Pour l’analyste, le Prefetch constitue une preuve médico-légale majeure confirmant l’exécution passée d’un binaire, même si celui-ci a été supprimé du disque. On y récupère les horodatages des huit derniers lancements, le nombre total d’exécutions et la liste des bibliothèques DLL chargées durant les dix premières secondes. Piège fréquent : ce service est désactivé par défaut sur les éditions Windows Server pour limiter les écritures disque.</p>
 </section>
 
 <section>
 <h2>Philocyber 💭</h2>
-<h3>La contre-attaque en cyberdéfense est-elle une légitime défense ?</h3>
-<p>Face à la multiplication des agressions numériques soutenues par des États ou des groupes criminels, certains préconisent d’accorder aux victimes un droit de contre-attaque active, appelé hackback (riposte offensive). D’un côté, cibler l’infrastructure de l’agresseur permet de neutraliser immédiatement la menace et de rétablir un pouvoir de dissuasion. De l’autre, le risque d’erreur d’attribution et de dommages collatéraux sur des systèmes tiers innocents fait craindre une escalade incontrôlable du chaos numérique. Si la défense reste purement passive, n’encourage-t-elle pas la permanence de l’agression ?</p>
+<h3>Faut-il pénaliser le paiement des rançons par les infrastructures critiques ?</h3>
+<p>Afin de tarir définitivement le modèle économique du rançongiciel, certains régulateurs prévoient d’interdire pénalement tout versement de rançon par les entités publiques et les opérateurs d’importance vitale. Pour les partisans de l’interdiction, refuser le compromis financier est la seule issue pour briser l’industrie cybercriminelle à grande échelle. À l’inverse, les praticiens rappellent que face à la paralysie d’un hôpital ou d’un réseau électrique, refuser la négociation peut engager des vies humaines immédiates. Peut-on moralement sacrifier la continuité d’un service vital au nom de la sécurité collective future ?</p>
 </section>
 
 <details>
 <summary>Historique des notions et réflexions</summary>
 <ul id="journal">
+<li>04/12/2026 — Notion : Fichiers Prefetch (.pf) | Réflexion : Interdiction légale du paiement des rançons cyber</li>
 <li>03/12/2026 — Notion : DLL Side-Loading (chargement latéral de DLL) | Réflexion : Ethique et légitimité de la contre-attaque cyber</li>
 <li>02/12/2026 — Notion : System Resource Usage Monitor (SRUM) | Réflexion : Sanctuarisation des infrastructures critiques et cyberguerre</li>
 <li>01/12/2026 — Notion : Alternate Data Streams (ADS) | Réflexion : Externalisation de la réponse à incident et souveraineté</li>
@@ -117,7 +125,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 </ul>
 </details>
 
-<footer>Dernière mise à jour : 3 décembre 2026</footer>
+<footer>Dernière mise à jour : 4 décembre 2026</footer>
 </main>
 </body>
 </html>
