@@ -47,6 +47,10 @@
     {
       "date": "2026-12-04",
       "titre": "Fichiers Prefetch (.pf)"
+    },
+    {
+      "date": "2026-12-05",
+      "titre": "Kerberoasting"
     }
   ],
   "reflexions": [
@@ -109,6 +113,11 @@
       "date": "2026-12-04",
       "titre": "Faut-il pénaliser le paiement des rançons par les infrastructures critiques ?",
       "label": "Interdiction légale du paiement des rançons cyber"
+    },
+    {
+      "date": "2026-12-05",
+      "titre": "Le modèle Zero Trust mène-t-il à la mort du lien social numérique ?",
+      "label": "Le Zero Trust et la méfiance généralisée"
     }
   ],
   "news": [
@@ -266,6 +275,21 @@
       "date": "2026-12-04",
       "titre": "Cyberattaque et fuite de données confirmée à la BRED",
       "url": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/"
+    },
+    {
+      "date": "2026-12-05",
+      "titre": "Failles critiques Veeam sous exploitation active",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+      "date": "2026-12-05",
+      "titre": "Exploitation active de failles dans PingIDM et Azure API Management",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
+    {
+      "date": "2026-12-05",
+      "titre": "Revendication d'une fuite massive chez Gironde Numérique",
+      "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/"
     }
   ]
 }

@@ -55,7 +55,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <main>
 <header>
 <h1>Daily Cyber News</h1>
-<p class="date">Vendredi 4 décembre 2026</p>
+<p class="date">Samedi 5 décembre 2026</p>
 </header>
 <!--BANNER--><!--/BANNER-->
 
@@ -63,7 +63,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <h2>Météo à Rennes ☁️</h2>
 <div class="weather">
 <div class="wtxt">
-<div class="temps"><div><b>7°</b><span>Matin</span></div><div><b>8°</b><span>Midi</span></div><div><b>8°</b><span>Soir</span></div></div>
+<div class="temps"><div><b>6°</b><span>Matin</span></div><div><b>7°</b><span>Midi</span></div><div><b>8°</b><span>Soir</span></div></div>
 <p class="row"><b>Tenue</b> : jean, gros pull, doudoune, baskets, écharpe</p>
 <p class="row"><b>Voiture</b> : Attention brouillard : conduire prudemment</p>
 </div>
@@ -74,43 +74,44 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <section>
 <h2>News Cyber 🚀</h2>
 <article>
-<h3>Exécution de code sans authentification sur les automates CODESYS</h3>
-<dl><dt>Victime</dt><dd>Automates programmables industriels (PLC) exploitant CODESYS Control</dd><dt>Attaque</dt><dd>RCE non authentifiée (exécution de code à distance)</dd><dt>Criticité</dt><dd><span class="crit c-i">importante</span></dd></dl>
-<p>Une faille critique découverte dans le runtime CODESYS Control permet à un attaquant d’exécuter du code arbitraire sur des automates industriels sans mot de passe ni action d’un opérateur. L’exploitation nécessite uniquement une accessibilité réseau aux services de programmation en ligne du contrôleur. Treize des vingt-six gammes de produits industriels affectées disposent déjà d’un correctif de sécurité.</p>
-<p class="src">The Hacker News, 3 déc.</p>
+<h3>Failles critiques Veeam sous exploitation active</h3>
+<dl><dt>Victime</dt><dd>Veeam Service Provider Console</dd><dt>Attaque</dt><dd>Écriture de fichier arbitraire et RCE (exécution de code à distance) (CVE-2026-58072)</dd><dt>Criticité</dt><dd><span class="crit c-i">importante</span></dd></dl>
+<p>Le Centre canadien pour la cybersécurité alerte sur l’exploitation active de deux vulnérabilités touchant la console d’administration Veeam Service Provider Console, pourtant corrigées en août 2026. La faille CVE-2026-58072 permet à un attaquant d’écrire des fichiers arbitraires sur le serveur de gestion pour en prendre le contrôle. Les plateformes de sauvegarde constituant une cible de choix pour les ransomwares (rançongiciels), ces attaques représentent une menace directe pour la résilience des infrastructures critiques.</p>
+<p class="src">The Hacker News, 5 déc.</p>
 </article>
 
 <article>
-<h3>Contournement des pare-feux Linux via une faille IPv6 vieille de 21 ans</h3>
-<dl><dt>Victime</dt><dd>Noyau Linux (sous-système Netfilter)</dd><dt>Attaque</dt><dd>CVE-2026-139281 (contournement de règles de filtrage avec état)</dd><dt>Criticité</dt><dd><span class="crit c-i">importante</span></dd></dl>
-<p>Une vulnérabilité critique affectant le suivi de connexions de Netfilter permet à un attaquant distant d’outrepasser les règles de pare-feu d’un système Linux via des paquets IPv6 fragmentés. Notée 9.1 sur 10 par Red Hat, la faille ne requiert aucun privilège ni interaction utilisateur pour atteindre des services censés être bloqués. Elle ne s’active que lorsque du trafic IPv6 fragmenté parvient directement à un noyau non corrigé.</p>
-<p class="src">The Hacker News, 3 déc.</p>
+<h3>Exploitation active de failles dans PingIDM et Azure API Management</h3>
+<dl><dt>Victime</dt><dd>Ping Identity PingIDM et Microsoft Azure API Management</dd><dt>Attaque</dt><dd>Vulnérabilités critiques d’authentification et passerelle d’API (CVE-2026-80325)</dd><dt>Criticité</dt><dd><span class="crit c-i">importante</span></dd></dl>
+<p>L’agence américaine CISA a ajouté trois vulnérabilités critiques affectant PingIDM et Microsoft Azure API Management à son catalogue des failles activement exploitées en conditions réelles. Ces briques logicielles assurent la gestion des identités et l’exposition d’interfaces de programmation sensibles dans de nombreux réseaux d’entreprise. Les agences fédérales américaines ont reçu l’ordre d’appliquer les correctifs d’ici le 7 décembre 2026.</p>
+<p class="src">The Hacker News, 5 déc.</p>
 </article>
 
 <article>
-<h3>Cyberattaque et fuite de données confirmée à la BRED</h3>
-<dl><dt>Victime</dt><dd>BRED Banque Populaire</dd><dt>Attaque</dt><dd>Cyberattaque et exfiltration de données</dd><dt>Criticité</dt><dd><span class="crit c-m">moyenne</span></dd></dl>
-<p>La banque française a confirmé avoir subi une fuite de données qui l’a contrainte à suspendre temporairement l’accès à son portail en ligne et à plusieurs opérations courantes. Les investigations initiales menées par l’établissement indiquent qu’aucune transaction frauduleuse n’a été détectée à ce stade. La nature exacte des données dérobées et le vecteur initial de compromission ne sont pas encore rendus publics.</p>
-<p class="src">ZATAZ, 3 déc.</p>
+<h3>Revendication d’une fuite massive chez Gironde Numérique</h3>
+<dl><dt>Victime</dt><dd>Gironde Numérique</dd><dt>Attaque</dt><dd>Exfiltration de données (1,7 To revendiqués)</dd><dt>Criticité</dt><dd><span class="crit c-m">moyenne</span></dd></dl>
+<p>Le syndicat mixte Gironde Numérique fait l’objet d’une cyberattaque revendiquée avec le vol supposé de 1,7 téraoctet de données. Des fichiers confidentiels ont été diffusés en guise d’échantillons afin d’attester de la réalité de l’intrusion. Le périmètre exact des systèmes compromis ainsi que l’impact pour les collectivités territoriales clientes n’ont pas encore été intégralement confirmés.</p>
+<p class="src">Cyberattaque.org, 4 déc.</p>
 </article>
 </section>
 
 <section>
-<h2>Today’s word is Fichiers Prefetch (.pf) 🔎</h2>
-<p class="def"><b>Définition</b> : Artefacts créés automatiquement par Windows pour accélérer le lancement des logiciels en enregistrant les fichiers et métadonnées nécessaires au démarrage de chaque application.</p>
-<p class="def"><b>Exemple</b> : La présence d’un fichier MIMIKATZ.EXE-B2A89F12.pf dans le répertoire C:\Windows\Prefetch attestant de l’exécution de cet outil offensif.</p>
-<p class="dfir"><b>Côté DFIR</b> : Pour l’analyste, le Prefetch constitue une preuve médico-légale majeure confirmant l’exécution passée d’un binaire, même si celui-ci a été supprimé du disque. On y récupère les horodatages des huit derniers lancements, le nombre total d’exécutions et la liste des bibliothèques DLL chargées durant les dix premières secondes. Piège fréquent : ce service est désactivé par défaut sur les éditions Windows Server pour limiter les écritures disque.</p>
+<h2>Today’s word is Kerberoasting 🔎</h2>
+<p class="def"><b>Définition</b> : Technique d’attaque post-compromission ciblant Active Directory qui consiste à demander des tickets de service Kerberos (TGS) pour des comptes associés à un SPN (Service Principal Name), afin de les casser hors ligne.</p>
+<p class="def"><b>Exemple</b> : Un attaquant disposant d’un compte utilisateur standard demande un ticket pour le compte de service d’une base SQL, puis extrait le hash pour le déchiffrer par force brute sur sa propre machine sans éveiller de soupçons sur le réseau.</p>
+<p class="dfir"><b>Côté DFIR</b> : Pour détecter le Kerberoasting, l’analyste DFIR doit surveiller l’événement Windows Security 4769 (demande de ticket TGS), en traquant les volumes anormaux de requêtes et l’usage de types de chiffrement faibles comme le RC4 (code 0x17). Le principal défi réside dans le fait que la demande de ticket est un comportement Kerberos standard, ce qui génère du bruit sans corrélation fine avec le profil du compte émetteur.</p>
 </section>
 
 <section>
 <h2>Philocyber 💭</h2>
-<h3>Faut-il pénaliser le paiement des rançons par les infrastructures critiques ?</h3>
-<p>Afin de tarir définitivement le modèle économique du rançongiciel, certains régulateurs prévoient d’interdire pénalement tout versement de rançon par les entités publiques et les opérateurs d’importance vitale. Pour les partisans de l’interdiction, refuser le compromis financier est la seule issue pour briser l’industrie cybercriminelle à grande échelle. À l’inverse, les praticiens rappellent que face à la paralysie d’un hôpital ou d’un réseau électrique, refuser la négociation peut engager des vies humaines immédiates. Peut-on moralement sacrifier la continuité d’un service vital au nom de la sécurité collective future ?</p>
+<h3>Le modèle Zero Trust mène-t-il à la mort du lien social numérique ?</h3>
+<p>L’architecture Zero Trust repose sur le principe de ne jamais faire confiance et de toujours vérifier chaque requête. Si cette logique est techniquement imparable pour contenir les compromissions, certains dénoncent l’institutionnalisation d’une méfiance généralisée où chaque utilisateur devient une menace par défaut. À l’inverse, d’autres avancent que seule une vérification technique absolue permet de préserver la liberté d’échanger au sein d’environnements intrinsèquement hostiles. Une coopération humaine saine peut-elle durablement s’épanouir sur un socle de suspicion perpétuelle ?</p>
 </section>
 
 <details>
 <summary>Historique des notions et réflexions</summary>
 <ul id="journal">
+<li>05/12/2026 — Notion : Kerberoasting | Réflexion : Le Zero Trust et la méfiance généralisée</li>
 <li>04/12/2026 — Notion : Fichiers Prefetch (.pf) | Réflexion : Interdiction légale du paiement des rançons cyber</li>
 <li>03/12/2026 — Notion : DLL Side-Loading (chargement latéral de DLL) | Réflexion : Ethique et légitimité de la contre-attaque cyber</li>
 <li>02/12/2026 — Notion : System Resource Usage Monitor (SRUM) | Réflexion : Sanctuarisation des infrastructures critiques et cyberguerre</li>
@@ -125,7 +126,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 </ul>
 </details>
 
-<footer>Dernière mise à jour : 4 décembre 2026</footer>
+<footer>Dernière mise à jour : 5 décembre 2026</footer>
 </main>
 </body>
 </html>
