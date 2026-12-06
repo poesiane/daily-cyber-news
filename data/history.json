@@ -51,6 +51,10 @@
     {
       "date": "2026-12-05",
       "titre": "Kerberoasting"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Master File Table ($MFT)"
     }
   ],
   "reflexions": [
@@ -118,6 +122,11 @@
       "date": "2026-12-05",
       "titre": "Le modèle Zero Trust mène-t-il à la mort du lien social numérique ?",
       "label": "Le Zero Trust et la méfiance généralisée"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Un éditeur peut-il pénétrer chez ses clients pour corriger une vulnérabilité ?",
+      "label": "Légitimité de l'intrusion corrective par les éditeurs"
     }
   ],
   "news": [
@@ -290,6 +299,21 @@
       "date": "2026-12-05",
       "titre": "Revendication d'une fuite massive chez Gironde Numérique",
       "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Alerte du FBI sur des cyberattaques par IA autonomes contre les infrastructures critiques",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Exploitation active d'une vulnérabilité dans les logiciels de sauvegarde Acronis",
+      "url": "https://www.cyberattaque.org/acronis-faille-cve-2026-87887/"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Compromission chez Mixpanel via une faille dans un logiciel tiers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
     }
   ]
 }
