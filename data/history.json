@@ -55,6 +55,10 @@
     {
       "date": "2026-12-06",
       "titre": "Master File Table ($MFT)"
+    },
+    {
+      "date": "2026-12-07",
+      "titre": "Parent PID Spoofing (usurpation de PPID)"
     }
   ],
   "reflexions": [
@@ -127,6 +131,11 @@
       "date": "2026-12-06",
       "titre": "Un éditeur peut-il pénétrer chez ses clients pour corriger une vulnérabilité ?",
       "label": "Légitimité de l'intrusion corrective par les éditeurs"
+    },
+    {
+      "date": "2026-12-07",
+      "titre": "Faut-il bannir le marché des vulnérabilités zero-day ?",
+      "label": "Éthique du marché des vulnérabilités zero-day"
     }
   ],
   "news": [
@@ -314,6 +323,21 @@
       "date": "2026-12-06",
       "titre": "Compromission chez Mixpanel via une faille dans un logiciel tiers",
       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    },
+    {
+      "date": "2026-12-07",
+      "titre": "Faille zero-day critique dans Microsoft Exchange Server",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee"
+    },
+    {
+      "date": "2026-12-07",
+      "titre": "Fuite de données de santé chez BIOPATH Laboratoires",
+      "url": "https://www.cyberattaque.org/biopath-les-numeros-de-securite-sociale-de-patients-exposes-apres-une-cyberattaque/"
+    },
+    {
+      "date": "2026-12-07",
+      "titre": "Revendication d'un ransomware contre le groupe Nestlé",
+      "url": "https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/"
     }
   ]
 }
