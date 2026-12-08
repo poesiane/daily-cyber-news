@@ -59,6 +59,10 @@
     {
       "date": "2026-12-07",
       "titre": "Parent PID Spoofing (usurpation de PPID)"
+    },
+    {
+      "date": "2026-12-08",
+      "titre": "Pass-the-Hash (PtH)"
     }
   ],
   "reflexions": [
@@ -136,6 +140,11 @@
       "date": "2026-12-07",
       "titre": "Faut-il bannir le marché des vulnérabilités zero-day ?",
       "label": "Éthique du marché des vulnérabilités zero-day"
+    },
+    {
+      "date": "2026-12-08",
+      "titre": "L'automatisation totale de la défense laisse-t-elle une place au discernement humain ?",
+      "label": "autonomie de la défense et responsabilité humaine"
     }
   ],
   "news": [
@@ -338,6 +347,21 @@
       "date": "2026-12-07",
       "titre": "Revendication d'un ransomware contre le groupe Nestlé",
       "url": "https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/"
+    },
+    {
+      "date": "2026-12-08",
+      "titre": "Cyberattaque mondiale contre le fabricant de batteries LG Energy Solution",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    },
+    {
+      "date": "2026-12-08",
+      "titre": "Alerte de la CISA sur une faille critique dans Microsoft Exchange",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+    },
+    {
+      "date": "2026-12-08",
+      "titre": "TeamViewer corrige une chaîne de vulnérabilités critique",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/"
     }
   ]
 }
