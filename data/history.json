@@ -63,6 +63,10 @@
     {
       "date": "2026-12-08",
       "titre": "Pass-the-Hash (PtH)"
+    },
+    {
+      "date": "2026-12-09",
+      "titre": "Bring Your Own Vulnerable Driver (BYOVD)"
     }
   ],
   "reflexions": [
@@ -145,6 +149,11 @@
       "date": "2026-12-08",
       "titre": "L'automatisation totale de la défense laisse-t-elle une place au discernement humain ?",
       "label": "autonomie de la défense et responsabilité humaine"
+    },
+    {
+      "date": "2026-12-09",
+      "titre": "Qui doit réparer les fondations invisibles du numérique ?",
+      "label": "Responsabilité de la maintenance du code ouvert"
     }
   ],
   "news": [
@@ -362,6 +371,21 @@
       "date": "2026-12-08",
       "titre": "TeamViewer corrige une chaîne de vulnérabilités critique",
       "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/"
+    },
+    {
+      "date": "2026-12-09",
+      "titre": "Exploitation active de la faille critique NemesIIS dans ASP.NET",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+    },
+    {
+      "date": "2026-12-09",
+      "titre": "Nouveau malware TURNTAG ciblant les automates industriels Rockwell",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    },
+    {
+      "date": "2026-12-09",
+      "titre": "Le ransomware Emperador neutralise les défenses avec SystemKiller",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
     }
   ]
 }
