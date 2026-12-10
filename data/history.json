@@ -67,6 +67,10 @@
     {
       "date": "2026-12-09",
       "titre": "Bring Your Own Vulnerable Driver (BYOVD)"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Timestomping (falsification d'horodatage)"
     }
   ],
   "reflexions": [
@@ -154,6 +158,11 @@
       "date": "2026-12-09",
       "titre": "Qui doit réparer les fondations invisibles du numérique ?",
       "label": "Responsabilité de la maintenance du code ouvert"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Peut-on concilier le droit à l'oubli et l'impératif d'investigation numérique ?",
+      "label": "Droit à l'oubli et conservation des traces forensiques"
     }
   ],
   "news": [
@@ -386,6 +395,21 @@
       "date": "2026-12-09",
       "titre": "Le ransomware Emperador neutralise les défenses avec SystemKiller",
       "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Faille zero-day critique exploitée dans Cisco Secure Email Gateway",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Exploitation active d'une faille critique dans FortiManager",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Suspension de HCP Terraform suite à une intrusion chez HashiCorp",
+      "url": "https://www.cyberattaque.org/cyberattaque-hashicorp-ibm-terraform-cloud/"
     }
   ]
 }
