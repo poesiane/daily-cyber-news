@@ -71,6 +71,10 @@
     {
       "date": "2026-12-10",
       "titre": "Timestomping (falsification d'horodatage)"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "Attaque DCSync"
     }
   ],
   "reflexions": [
@@ -163,6 +167,11 @@
       "date": "2026-12-10",
       "titre": "Peut-on concilier le droit à l'oubli et l'impératif d'investigation numérique ?",
       "label": "Droit à l'oubli et conservation des traces forensiques"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "Accepter l'inévitabilité de l'intrusion trahit-il l'idéal de sécurité ?",
+      "label": "Présomption de compromission et redéfinition de la sécurité"
     }
   ],
   "news": [
@@ -410,6 +419,21 @@
       "date": "2026-12-10",
       "titre": "Suspension de HCP Terraform suite à une intrusion chez HashiCorp",
       "url": "https://www.cyberattaque.org/cyberattaque-hashicorp-ibm-terraform-cloud/"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "Correctif d'urgence pour une faille activement exploitée dans Microsoft IIS",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "Failles zero-day exploitées contre les passerelles F5 BIG-IP",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "Zero-day SharePoint et bootkit furtif sur Citrix NetScaler",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
     }
   ]
 }
