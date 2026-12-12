@@ -75,6 +75,10 @@
     {
       "date": "2026-12-11",
       "titre": "Attaque DCSync"
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "Event Tracing for Windows (ETW)"
     }
   ],
   "reflexions": [
@@ -172,6 +176,11 @@
       "date": "2026-12-11",
       "titre": "Accepter l'inévitabilité de l'intrusion trahit-il l'idéal de sécurité ?",
       "label": "Présomption de compromission et redéfinition de la sécurité"
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "La tromperie défensive est-elle un artifice éthique acceptable ?",
+      "label": "Éthique du leurre et déception défensive"
     }
   ],
   "news": [
@@ -434,6 +443,21 @@
       "date": "2026-12-11",
       "titre": "Zero-day SharePoint et bootkit furtif sur Citrix NetScaler",
       "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "Intrusion à la direction générale du Trésor",
+      "url": "https://www.cyberattaque.org/cyberattaque-a-bercy-des-pirates-infiltrent-la-direction-generale-du-tresor-en-exploitant-une-faille-microsoft/"
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "Cyberattaque contre le réseau d'eau potable de Charente-Maritime",
+      "url": "https://www.cyberattaque.org/rese-distributeur-eau-potable-de-charente-maritime-cyberattaque/"
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "Turla déploie la backdoor ShadowWraith compilée en mémoire",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
     }
   ]
 }
