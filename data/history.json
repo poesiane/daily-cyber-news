@@ -79,6 +79,10 @@
     {
       "date": "2026-12-12",
       "titre": "Event Tracing for Windows (ETW)"
+    },
+    {
+      "date": "2026-12-13",
+      "titre": "Souscription d'événements WMI (WMI Event Subscription)"
     }
   ],
   "reflexions": [
@@ -181,6 +185,11 @@
       "date": "2026-12-12",
       "titre": "La tromperie défensive est-elle un artifice éthique acceptable ?",
       "label": "Éthique du leurre et déception défensive"
+    },
+    {
+      "date": "2026-12-13",
+      "titre": "La sécurité collective peut-elle dépendre de monopoles technologiques privés ?",
+      "label": "Privatisation de la cyberdéfense et souveraineté régalienne"
     }
   ],
   "news": [
@@ -458,6 +467,21 @@
       "date": "2026-12-12",
       "titre": "Turla déploie la backdoor ShadowWraith compilée en mémoire",
       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+    },
+    {
+      "date": "2026-12-13",
+      "titre": "Cellule de crise activée aux ministères du Travail et de la Santé",
+      "url": "https://www.cyberattaque.org/le-ministere-du-travail-et-de-la-sante-active-une-cellule-de-crise-apres-une-cyberattaque/"
+    },
+    {
+      "date": "2026-12-13",
+      "titre": "Campagne d'espionnage StormBamboo via l'implant Sliver",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    },
+    {
+      "date": "2026-12-13",
+      "titre": "Exposition des données d'achat des clients de Super U",
+      "url": "https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/"
     }
   ]
 }
