@@ -87,6 +87,10 @@
     {
       "date": "2026-12-14",
       "titre": "Shellbags"
+    },
+    {
+      "date": "2026-12-15",
+      "titre": "Volume Shadow Copies (VSC)"
     }
   ],
   "reflexions": [
@@ -199,6 +203,11 @@
       "date": "2026-12-14",
       "titre": "Peut-on encore se fier à la preuve numérique face à la falsification par IA ?",
       "label": "Valeur de la preuve numérique face à l'IA"
+    },
+    {
+      "date": "2026-12-15",
+      "titre": "La cyber-assurance alimente-t-elle le modèle économique des attaquants ?",
+      "label": "Rôle des cyber-assurances dans l'économie du rançongiciel"
     }
   ],
   "news": [
@@ -506,6 +515,21 @@
       "date": "2026-12-14",
       "titre": "Démantèlement international de l'infrastructure du ransomware Akira",
       "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    },
+    {
+      "date": "2026-12-15",
+      "titre": "Vol de données bancaires à la SNCF via un prestataire",
+      "url": "https://www.cyberattaque.org/sncf-les-coordonnees-bancaires-des-cheminots-exposees-apres-le-piratage-de-leur-logiciel-de-notes-de-frais/"
+    },
+    {
+      "date": "2026-12-15",
+      "titre": "Incident cyber à l'agence britannique de fusion nucléaire",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/"
+    },
+    {
+      "date": "2026-12-15",
+      "titre": "L'installeur officiel du client Mailbird piégé avec un malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
     }
   ]
 }
