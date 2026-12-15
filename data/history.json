@@ -91,6 +91,10 @@
     {
       "date": "2026-12-15",
       "titre": "Volume Shadow Copies (VSC)"
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "Fichiers de raccourci LNK (Windows Shortcut Files)"
     }
   ],
   "reflexions": [
@@ -208,6 +212,11 @@
       "date": "2026-12-15",
       "titre": "La cyber-assurance alimente-t-elle le modèle économique des attaquants ?",
       "label": "Rôle des cyber-assurances dans l'économie du rançongiciel"
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "La numérisation des infrastructures vitales rend-elle la société intrinsèquement indéfendable ?",
+      "label": "numérisation des infrastructures critiques et vulnérabilité existentielle"
     }
   ],
   "news": [
@@ -530,6 +539,21 @@
       "date": "2026-12-15",
       "titre": "L'installeur officiel du client Mailbird piégé avec un malware",
       "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "Sanctions européennes contre une unité iranienne après des sabotages en France",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne"
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "Compromission de la chaîne logistique du logiciel industriel DEUTZ SerDia",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "Exploitation active d'une vulnérabilité critique sur Citrix NetScaler SVM",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
     }
   ]
 }
