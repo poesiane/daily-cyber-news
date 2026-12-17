@@ -95,6 +95,10 @@
     {
       "date": "2026-12-16",
       "titre": "Fichiers de raccourci LNK (Windows Shortcut Files)"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Master Boot Record (MBR) et GUID Partition Table (GPT)"
     }
   ],
   "reflexions": [
@@ -217,6 +221,11 @@
       "date": "2026-12-16",
       "titre": "La numérisation des infrastructures vitales rend-elle la société intrinsèquement indéfendable ?",
       "label": "numérisation des infrastructures critiques et vulnérabilité existentielle"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "La neutralité du code face à l'usage malveillant",
+      "label": "responsabilité et neutralité du code informatique"
     }
   ],
   "news": [
@@ -554,6 +563,26 @@
       "date": "2026-12-16",
       "titre": "Exploitation active d'une vulnérabilité critique sur Citrix NetScaler SVM",
       "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Cisco alerte sur une faille critique activement exploitée dans ses pare-feux ASA et FTD",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Alerte maximale sur une faille critique dans les pare-feux Cisco ASA et FTD",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Exploitation d'une faille critique sur les passerelles Barracuda ESG",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Des attaquants détournent une faille de FortiWeb pour poser des backdoors",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
     }
   ]
 }
