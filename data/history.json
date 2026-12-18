@@ -99,6 +99,10 @@
     {
       "date": "2026-12-17",
       "titre": "Master Boot Record (MBR) et GUID Partition Table (GPT)"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "UserAssist"
     }
   ],
   "reflexions": [
@@ -226,6 +230,11 @@
       "date": "2026-12-17",
       "titre": "La neutralité du code face à l'usage malveillant",
       "label": "responsabilité et neutralité du code informatique"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "Faut-il imposer la divulgation publique immédiate de toute vulnérabilité zero-day ?",
+      "label": "Divulgation publique des failles zero-day et gestion du risque"
     }
   ],
   "news": [
@@ -583,6 +592,21 @@
       "date": "2026-12-17",
       "titre": "Des attaquants détournent une faille de FortiWeb pour poser des backdoors",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "Quatre failles critiques dans VMware exposent les hyperviseurs",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "Exploitation active d'une faille critique sur SonicWall SMA 1000",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "1Password victime d'une intrusion via une fausse offre d'emploi",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
     }
   ]
 }
