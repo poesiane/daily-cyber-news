@@ -103,6 +103,10 @@
     {
       "date": "2026-12-18",
       "titre": "UserAssist"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Background Activity Moderator (BAM)"
     }
   ],
   "reflexions": [
@@ -235,6 +239,11 @@
       "date": "2026-12-18",
       "titre": "Faut-il imposer la divulgation publique immédiate de toute vulnérabilité zero-day ?",
       "label": "Divulgation publique des failles zero-day et gestion du risque"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "La régression analogique est-elle l'ultime rempart cyber ?",
+      "label": "Résilience analogique face aux cybermenaces systémiques"
     }
   ],
   "news": [
@@ -607,6 +616,21 @@
       "date": "2026-12-18",
       "titre": "1Password victime d'une intrusion via une fausse offre d'emploi",
       "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Deux géants de l'énergie polonais visés par des cyberattaques",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "L'ANSSI relève les exigences minimales pour RSA et ECC",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Déclenchement d'une faille critique du noyau Linux sans MPTCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
     }
   ]
 }
