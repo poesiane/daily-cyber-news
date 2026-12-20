@@ -107,6 +107,10 @@
     {
       "date": "2026-12-19",
       "titre": "Background Activity Moderator (BAM)"
+    },
+    {
+      "date": "2026-12-20",
+      "titre": "BITS Jobs (Background Intelligent Transfer Service)"
     }
   ],
   "reflexions": [
@@ -244,6 +248,11 @@
       "date": "2026-12-19",
       "titre": "La régression analogique est-elle l'ultime rempart cyber ?",
       "label": "Résilience analogique face aux cybermenaces systémiques"
+    },
+    {
+      "date": "2026-12-20",
+      "titre": "Le cyberespace peut-il être un bien commun mondial ?",
+      "label": "Le cyberespace entre bien commun et souverainetés fragmentées"
     }
   ],
   "news": [
@@ -631,6 +640,21 @@
       "date": "2026-12-19",
       "titre": "Déclenchement d'une faille critique du noyau Linux sans MPTCP",
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    },
+    {
+      "date": "2026-12-20",
+      "titre": "Données de la salle de commande du tunnel du Grand-Saint-Bernard compromises",
+      "url": "https://www.cyberattaque.org/tunnel-du-grand-saint-bernard-les-donnees-sensibles-de-la-salle-de-commande-exposees-apres-une-cyberattaque/"
+    },
+    {
+      "date": "2026-12-20",
+      "titre": "Faux correctifs GitHub piégés distribuant des malwares",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+      "date": "2026-12-20",
+      "titre": "Fuite de données d'assurés chez Leocare",
+      "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/"
     }
   ]
 }
