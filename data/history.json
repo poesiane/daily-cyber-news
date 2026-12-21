@@ -111,6 +111,10 @@
     {
       "date": "2026-12-20",
       "titre": "BITS Jobs (Background Intelligent Transfer Service)"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "Manipulation de jetons d'accès (Access Token Manipulation)"
     }
   ],
   "reflexions": [
@@ -253,6 +257,11 @@
       "date": "2026-12-20",
       "titre": "Le cyberespace peut-il être un bien commun mondial ?",
       "label": "Le cyberespace entre bien commun et souverainetés fragmentées"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "La désobéissance civile numérique est-elle moralement justifiable ?",
+      "label": "Légitimité éthique de la désobéissance civile numérique"
     }
   ],
   "news": [
@@ -655,6 +664,21 @@
       "date": "2026-12-20",
       "titre": "Fuite de données d'assurés chez Leocare",
       "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "Vulnérabilité critique activement exploitée dans Keycloak",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "Le préjudice d'Arkéa réévalué à 220 millions d'euros",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "Fuite de données chez Bolttech affectant plusieurs enseignes françaises",
+      "url": "https://www.cyberattaque.org/cyberattaque-chez-bolttech-les-clients-de-la-fnac-back-market-et-14-autres-enseignes-concernes/"
     }
   ]
 }
