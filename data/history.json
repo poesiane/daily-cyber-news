@@ -115,6 +115,10 @@
     {
       "date": "2026-12-21",
       "titre": "Manipulation de jetons d'accès (Access Token Manipulation)"
+    },
+    {
+      "date": "2026-12-22",
+      "titre": "Virtual Address Descriptor (VAD)"
     }
   ],
   "reflexions": [
@@ -262,6 +266,11 @@
       "date": "2026-12-21",
       "titre": "La désobéissance civile numérique est-elle moralement justifiable ?",
       "label": "Légitimité éthique de la désobéissance civile numérique"
+    },
+    {
+      "date": "2026-12-22",
+      "titre": "La sécurité par l'effacement condamne-t-elle la mémoire historique ?",
+      "label": "Sécurité numérique et effacement de la mémoire historique"
     }
   ],
   "news": [
@@ -679,6 +688,21 @@
       "date": "2026-12-21",
       "titre": "Fuite de données chez Bolttech affectant plusieurs enseignes françaises",
       "url": "https://www.cyberattaque.org/cyberattaque-chez-bolttech-les-clients-de-la-fnac-back-market-et-14-autres-enseignes-concernes/"
+    },
+    {
+      "date": "2026-12-22",
+      "titre": "Intrusion chez Ivanti et détournement d'identifiants cloud",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+      "date": "2026-12-22",
+      "titre": "Vulnérabilité zero-day corrigée en urgence sur iOS et iPadOS",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+      "date": "2026-12-22",
+      "titre": "Vol de données personnelles chez Fnac Darty",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees"
     }
   ]
 }
