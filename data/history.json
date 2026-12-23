@@ -119,6 +119,10 @@
     {
       "date": "2026-12-22",
       "titre": "Virtual Address Descriptor (VAD)"
+    },
+    {
+      "date": "2026-12-23",
+      "titre": "Pass-the-Ticket (PtT)"
     }
   ],
   "reflexions": [
@@ -271,6 +275,11 @@
       "date": "2026-12-22",
       "titre": "La sécurité par l'effacement condamne-t-elle la mémoire historique ?",
       "label": "Sécurité numérique et effacement de la mémoire historique"
+    },
+    {
+      "date": "2026-12-23",
+      "titre": "La défense informatique est-elle condamnée par l'asymétrie économique de la cybersécurité ?",
+      "label": "Asymétrie économique entre défenseurs et cyberattaquants"
     }
   ],
   "news": [
@@ -703,6 +712,21 @@
       "date": "2026-12-22",
       "titre": "Vol de données personnelles chez Fnac Darty",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees"
+    },
+    {
+      "date": "2026-12-23",
+      "titre": "ServiceNow alerte sur une vulnérabilité zero-day activement exploitée",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    },
+    {
+      "date": "2026-12-23",
+      "titre": "Cyberattaque confirmée chez l'éditeur logistique Infflux",
+      "url": "https://www.cyberattaque.org/infflux-la-cyberattaque-se-confirme-chez-le-geant-francais-des-logiciels-logistiques/"
+    },
+    {
+      "date": "2026-12-23",
+      "titre": "Vol de données massif revendiqué chez Isoskèle",
+      "url": "https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/"
     }
   ]
 }
