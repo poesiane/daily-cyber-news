@@ -123,6 +123,10 @@
     {
       "date": "2026-12-23",
       "titre": "Pass-the-Ticket (PtT)"
+    },
+    {
+      "date": "2026-12-24",
+      "titre": "Jump Lists (Listes de raccourcis)"
     }
   ],
   "reflexions": [
@@ -280,6 +284,11 @@
       "date": "2026-12-23",
       "titre": "La défense informatique est-elle condamnée par l'asymétrie économique de la cybersécurité ?",
       "label": "Asymétrie économique entre défenseurs et cyberattaquants"
+    },
+    {
+      "date": "2026-12-24",
+      "titre": "Le principe de précaution doit-il s'appliquer au déploiement du code ?",
+      "label": "principe de précaution appliqué aux innovations numériques"
     }
   ],
   "news": [
@@ -727,6 +736,21 @@
       "date": "2026-12-23",
       "titre": "Vol de données massif revendiqué chez Isoskèle",
       "url": "https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/"
+    },
+    {
+      "date": "2026-12-24",
+      "titre": "Exploitation active de vulnérabilités critiques sur Trellix HX",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+      "date": "2026-12-24",
+      "titre": "Faille non corrigée dans la signature SMB de Windows",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    },
+    {
+      "date": "2026-12-24",
+      "titre": "Fuite de données sensibles confirmée à la MGEN",
+      "url": "https://www.cyberattaque.org/cyberattaque-contre-la-mgen-les-donnees-sensibles-de-ses-adherents-compromises/"
     }
   ]
 }
