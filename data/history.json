@@ -127,6 +127,10 @@
     {
       "date": "2026-12-24",
       "titre": "Jump Lists (Listes de raccourcis)"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "DNS Tunneling (tunneling DNS)"
     }
   ],
   "reflexions": [
@@ -289,6 +293,11 @@
       "date": "2026-12-24",
       "titre": "Le principe de précaution doit-il s'appliquer au déploiement du code ?",
       "label": "principe de précaution appliqué aux innovations numériques"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "Peut-il exister une trêve dans le cyberespace ?",
+      "label": "L'absence de trêve dans les conflits cyber"
     }
   ],
   "news": [
@@ -751,6 +760,21 @@
       "date": "2026-12-24",
       "titre": "Fuite de données sensibles confirmée à la MGEN",
       "url": "https://www.cyberattaque.org/cyberattaque-contre-la-mgen-les-donnees-sensibles-de-ses-adherents-compromises/"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "Zero-days activement exploités dans les serveurs PaperCut",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "Backdoor découverte dans le paquet anacron de Debian et Ubuntu",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "Suspension du site amendes.gouv.fr après une fuite de données",
+      "url": "https://www.lesnumeriques.com/societe-numerique/le-site-amendes-gouv-fr-pirate-a-noel-sans-paiement-a-temps-votre-pv-de-90-peut-grimper-a-375-n270028.html"
     }
   ]
 }
