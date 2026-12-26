@@ -131,6 +131,10 @@
     {
       "date": "2026-12-25",
       "titre": "DNS Tunneling (tunneling DNS)"
+    },
+    {
+      "date": "2026-12-26",
+      "titre": "Process Doppelgänging"
     }
   ],
   "reflexions": [
@@ -298,6 +302,11 @@
       "date": "2026-12-25",
       "titre": "Peut-il exister une trêve dans le cyberespace ?",
       "label": "L'absence de trêve dans les conflits cyber"
+    },
+    {
+      "date": "2026-12-26",
+      "titre": "Alerter au risque d'asphyxier : où placer le curseur de la vigilance ?",
+      "label": "Seuil d'alerte cyber et fatigue décisionnelle en gestion de crise"
     }
   ],
   "news": [
@@ -775,6 +784,21 @@
       "date": "2026-12-25",
       "titre": "Suspension du site amendes.gouv.fr après une fuite de données",
       "url": "https://www.lesnumeriques.com/societe-numerique/le-site-amendes-gouv-fr-pirate-a-noel-sans-paiement-a-temps-votre-pv-de-90-peut-grimper-a-375-n270028.html"
+    },
+    {
+      "date": "2026-12-26",
+      "titre": "Cyberattaques en série contre le ministère de l'Intérieur, Suez et TotalEnergies",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies"
+    },
+    {
+      "date": "2026-12-26",
+      "titre": "Lazarus déploie une nouvelle version du malware BLINDINGCAN",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    },
+    {
+      "date": "2026-12-26",
+      "titre": "Faille critique RCE dans Adminer non corrigée dans l'image Docker officielle",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
     }
   ]
 }
