@@ -135,6 +135,10 @@
     {
       "date": "2026-12-26",
       "titre": "Process Doppelgänging"
+    },
+    {
+      "date": "2026-12-27",
+      "titre": "Reflective DLL Injection (injection de DLL réfléchie)"
     }
   ],
   "reflexions": [
@@ -307,6 +311,11 @@
       "date": "2026-12-26",
       "titre": "Alerter au risque d'asphyxier : où placer le curseur de la vigilance ?",
       "label": "Seuil d'alerte cyber et fatigue décisionnelle en gestion de crise"
+    },
+    {
+      "date": "2026-12-27",
+      "titre": "La monoculture logicielle crée-t-elle un risque systémique inacceptable ?",
+      "label": "Monoculture logicielle et risque systémique en cybersécurité"
     }
   ],
   "news": [
@@ -799,6 +808,21 @@
       "date": "2026-12-26",
       "titre": "Faille critique RCE dans Adminer non corrigée dans l'image Docker officielle",
       "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
+    {
+      "date": "2026-12-27",
+      "titre": "Indisponibilité prolongée des services en ligne de l'Agirc-Arrco",
+      "url": "https://www.cyberattaque.org/agirc-arrco-site-inaccessible-cyberattaque/"
+    },
+    {
+      "date": "2026-12-27",
+      "titre": "Fuite de données chez La Poste Mobile via la compromission d'Infflux",
+      "url": "https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/"
+    },
+    {
+      "date": "2026-12-27",
+      "titre": "Vol de données bancaires chez le géant italien du paiement Nexi",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     }
   ]
 }
