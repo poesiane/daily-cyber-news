@@ -139,6 +139,10 @@
     {
       "date": "2026-12-27",
       "titre": "Reflective DLL Injection (injection de DLL réfléchie)"
+    },
+    {
+      "date": "2026-12-28",
+      "titre": "COM Hijacking (détournement d'objets COM)"
     }
   ],
   "reflexions": [
@@ -316,6 +320,11 @@
       "date": "2026-12-27",
       "titre": "La monoculture logicielle crée-t-elle un risque systémique inacceptable ?",
       "label": "Monoculture logicielle et risque systémique en cybersécurité"
+    },
+    {
+      "date": "2026-12-28",
+      "titre": "Faut-il sacrifier le secret commercial au devoir d'alerte ?",
+      "label": "Transparence des incidents et secret des affaires"
     }
   ],
   "news": [
@@ -823,6 +832,21 @@
       "date": "2026-12-27",
       "titre": "Vol de données bancaires chez le géant italien du paiement Nexi",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "date": "2026-12-28",
+      "titre": "Le prestataire français XEFI ciblé par un groupe de piratage",
+      "url": "https://www.cyberattaque.org/le-prestataire-informatique-xefi-dans-le-viseur-dun-nouveau-groupe-de-hackers/"
+    },
+    {
+      "date": "2026-12-28",
+      "titre": "Faille critique dans le logiciel de visioconférence Pexip",
+      "url": "https://www.cyberattaque.org/pexip-faille-critique-cve-2026-138599/"
+    },
+    {
+      "date": "2026-12-28",
+      "titre": "Compromission des bacs à sable d'exécution chez Mistral AI",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/nous-regrettons-sincerement-cet-incident-mistral-le-chatgpt-francais-a-ete-pirate-n270072.html"
     }
   ]
 }
