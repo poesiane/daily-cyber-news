@@ -143,6 +143,10 @@
     {
       "date": "2026-12-28",
       "titre": "COM Hijacking (détournement d'objets COM)"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "AS-REP Roasting"
     }
   ],
   "reflexions": [
@@ -325,6 +329,11 @@
       "date": "2026-12-28",
       "titre": "Faut-il sacrifier le secret commercial au devoir d'alerte ?",
       "label": "Transparence des incidents et secret des affaires"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "Les outils d'attaque à double usage doivent-ils être accessibles à tous ?",
+      "label": "Ambivalence éthique des outils cybersécurité à double usage"
     }
   ],
   "news": [
@@ -847,6 +856,21 @@
       "date": "2026-12-28",
       "titre": "Compromission des bacs à sable d'exécution chez Mistral AI",
       "url": "https://www.lesnumeriques.com/intelligence-artificielle/nous-regrettons-sincerement-cet-incident-mistral-le-chatgpt-francais-a-ete-pirate-n270072.html"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "Compromission de la plateforme Ansible Galaxy",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "Vol d'identifiants sur Citrix Endpoint Management",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+      "date": "2026-12-29",
+      "titre": "Faille critique sur les serveurs de messagerie mailcow",
+      "url": "https://www.cyberattaque.org/une-faille-critique-de-mailcow-permet-aux-hackers-dacceder-a-toutes-les-boites-email-dun-serveur/"
     }
   ]
 }
