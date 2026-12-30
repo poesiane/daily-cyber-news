@@ -147,6 +147,10 @@
     {
       "date": "2026-12-29",
       "titre": "AS-REP Roasting"
+    },
+    {
+      "date": "2026-12-30",
+      "titre": "Data Protection API (DPAPI)"
     }
   ],
   "reflexions": [
@@ -334,6 +338,11 @@
       "date": "2026-12-29",
       "titre": "Les outils d'attaque à double usage doivent-ils être accessibles à tous ?",
       "label": "Ambivalence éthique des outils cybersécurité à double usage"
+    },
+    {
+      "date": "2026-12-30",
+      "titre": "Faut-il déconnecter un système vital au risque de créer un péril immédiat ?",
+      "label": "Dilemme entre confinement d'urgence et continuité vitale"
     }
   ],
   "news": [
@@ -871,6 +880,21 @@
       "date": "2026-12-29",
       "titre": "Faille critique sur les serveurs de messagerie mailcow",
       "url": "https://www.cyberattaque.org/une-faille-critique-de-mailcow-permet-aux-hackers-dacceder-a-toutes-les-boites-email-dun-serveur/"
+    },
+    {
+      "date": "2026-12-30",
+      "titre": "Contournement des pare-feux IPv6 sous Linux via la faille BunkerBuster",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+      "date": "2026-12-30",
+      "titre": "Vulnérabilité critique d'élévation de privilèges dans la bibliothèque glibc",
+      "url": "https://www.lesnumeriques.com/appli-logiciel/faille-linux-une-vulnerabilite-vieille-de-26-ans-donne-acces-a-tout-le-systeme-sans-mot-de-passe-voici-comment-s-en-proteger-n270170.html"
+    },
+    {
+      "date": "2026-12-30",
+      "titre": "Défaçage et revendication d'exfiltration de données à l'Assemblée nationale",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage"
     }
   ]
 }
