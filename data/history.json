@@ -151,6 +151,10 @@
     {
       "date": "2026-12-30",
       "titre": "Data Protection API (DPAPI)"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "Empreinte JA4 (JA4 Fingerprinting)"
     }
   ],
   "reflexions": [
@@ -343,6 +347,11 @@
       "date": "2026-12-30",
       "titre": "Faut-il déconnecter un système vital au risque de créer un péril immédiat ?",
       "label": "Dilemme entre confinement d'urgence et continuité vitale"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "Couper les services publics pour les protéger : défense salutaire ou déni consenti ?",
+      "label": "Déconnexion préventive des services publics face aux attaques"
     }
   ],
   "news": [
@@ -895,6 +904,21 @@
       "date": "2026-12-30",
       "titre": "Défaçage et revendication d'exfiltration de données à l'Assemblée nationale",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "Nouvelle cyberattaque contre l'ANTS et suspension des permis",
+      "url": "https://www.cyberattaque.org/ants-une-nouvelle-cyberattaque-confirmee-les-demandes-de-permis-de-conduire-suspendues/"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "Alerte de la NSA et du NIST sur l'obsolescence prématurée de P-256 et Ed25519",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "Fuite de données massive sur Parcoursup revendiquée par un pirate",
+      "url": "https://www.cyberattaque.org/cyberattaque-de-parcoursup-plus-de-2-millions-denregistrements-en-fuite/"
     }
   ]
 }
