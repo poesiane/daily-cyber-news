@@ -155,6 +155,10 @@
     {
       "date": "2026-12-31",
       "titre": "Empreinte JA4 (JA4 Fingerprinting)"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "Attaque Golden Ticket (Ticket d'or)"
     }
   ],
   "reflexions": [
@@ -352,6 +356,11 @@
       "date": "2026-12-31",
       "titre": "Couper les services publics pour les protéger : défense salutaire ou déni consenti ?",
       "label": "Déconnexion préventive des services publics face aux attaques"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "Léguons-nous aux générations futures un cyberespace intrinsèquement toxique ?",
+      "label": "Dette technique cumulative et responsabilité intergénérationnelle"
     }
   ],
   "news": [
@@ -919,6 +928,21 @@
       "date": "2026-12-31",
       "titre": "Fuite de données massive sur Parcoursup revendiquée par un pirate",
       "url": "https://www.cyberattaque.org/cyberattaque-de-parcoursup-plus-de-2-millions-denregistrements-en-fuite/"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "Alerte de la CISA sur l'exploitation active d'une faille critique dans HaloPSA",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "Compromission de la console d'administration de Foxit",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "Vol de 7,5 millions d'enregistrements revendiqué chez CEVA Logistics",
+      "url": "https://www.cyberattaque.org/ceva-logistics-75-millions-denregistrements-revendiques-chez-une-filiale-de-cma-cgm/"
     }
   ]
 }
