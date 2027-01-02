@@ -159,6 +159,10 @@
     {
       "date": "2027-01-01",
       "titre": "Attaque Golden Ticket (Ticket d'or)"
+    },
+    {
+      "date": "2027-01-02",
+      "titre": "Extended Berkeley Packet Filter (eBPF)"
     }
   ],
   "reflexions": [
@@ -361,6 +365,11 @@
       "date": "2027-01-01",
       "titre": "Léguons-nous aux générations futures un cyberespace intrinsèquement toxique ?",
       "label": "Dette technique cumulative et responsabilité intergénérationnelle"
+    },
+    {
+      "date": "2027-01-02",
+      "titre": "La sécurité numérique justifie-t-elle l'obsolescence et l'exclusion sociale ?",
+      "label": "Sécurité numérique et obsolescence matérielle discriminatoire"
     }
   ],
   "news": [
@@ -943,6 +952,21 @@
       "date": "2027-01-01",
       "titre": "Vol de 7,5 millions d'enregistrements revendiqué chez CEVA Logistics",
       "url": "https://www.cyberattaque.org/ceva-logistics-75-millions-denregistrements-revendiques-chez-une-filiale-de-cma-cgm/"
+    },
+    {
+      "date": "2027-01-02",
+      "titre": "Michelin visé par une cyberattaque et contraint d'isoler ses systèmes",
+      "url": "https://www.cyberattaque.org/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-informatiques/"
+    },
+    {
+      "date": "2027-01-02",
+      "titre": "Revendication d'un vol massif de données au ministère du Logement",
+      "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/"
+    },
+    {
+      "date": "2027-01-02",
+      "titre": "Découverte de d0wnp0ur, un kit d'exploitation ciblant Safari sur iOS",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
     }
   ]
 }
